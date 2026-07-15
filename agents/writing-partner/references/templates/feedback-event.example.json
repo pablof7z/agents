@@ -1,0 +1,37 @@
+{
+  "schema": "writing-partner/feedback-event/v1",
+  "event_id": "evt-example",
+  "timestamp": "2026-01-01T00:00:00Z",
+  "project": "example-project",
+  "event_type": "comparative_reaction",
+  "context": {
+    "writing_mode": "long-form-essay",
+    "topic": "example topic",
+    "intended_audience": "technically literate reader",
+    "purpose": "develop an argument",
+    "artifact_stage": "calibration"
+  },
+  "source_material": {
+    "artifact_ref": "projects/example-project/canonical.md",
+    "target_span": "paragraph-2",
+    "quoted_text": "Example passage"
+  },
+  "user_response": {
+    "feedback_verbatim": "This sounds too pleased with itself.",
+    "preferred_candidate": "candidate-b",
+    "rejected_candidates": ["candidate-a"],
+    "endorsement_strength": "relative-only",
+    "direct_user_edit": null
+  },
+  "interpretation": {
+    "proposed_dimensions": ["rhetorical-pressure"],
+    "proposed_rule": "Repeated landing sentences may feel performed.",
+    "proposed_scope": "local",
+    "confidence": "low"
+  },
+  "provenance": {
+    "generator": "ephemeral-probe-worker",
+    "experiment_id": "exp-example",
+    "voice_snapshot_version": null
+  }
+}

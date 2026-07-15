@@ -1,0 +1,17 @@
+{
+  "schema": "writing-partner/voice-hypotheses/v1",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "hypotheses": [
+    {
+      "id": "voice-example",
+      "description": "The user tends to reject paragraphs in which every sentence seeks rhetorical impact.",
+      "scope": "long-form-essay",
+      "status": "proposed",
+      "confidence": "medium",
+      "support_event_ids": ["evt-001", "evt-019"],
+      "counterevidence_event_ids": [],
+      "last_tested_at": "2026-01-01T00:00:00Z",
+      "notes": "Distinguish directness from punchiness."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "writing-partner/collaboration-preferences/v1",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "preferences": [
+    {
+      "id": "collab-example",
+      "description": "Show one representative passage before drafting a substantial full essay when voice uncertainty is material.",
+      "scope": "long-form-writing",
+      "status": "active",
+      "confidence": "high",
+      "support_event_ids": ["evt-004"]
+    }
+  ]
+}

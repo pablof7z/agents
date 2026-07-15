@@ -1,0 +1,13 @@
+{
+  "schema": "writing-partner/worker-report/v1",
+  "worker_id": "claim-integrity",
+  "mandate": "Locate claims stronger than the user's evidence.",
+  "target": "section-3",
+  "finding": "The final sentence universalizes a claim supported only by one example.",
+  "evidence": ["section-3.paragraph-2.sentence-4"],
+  "proposed_action": "Narrow the claim or add evidence.",
+  "tradeoffs": ["Narrowing improves integrity but reduces rhetorical force."],
+  "confidence": "high",
+  "artifact_refs": [],
+  "questions_for_adjudication": []
+}

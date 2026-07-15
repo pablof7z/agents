@@ -1,0 +1,32 @@
+{
+  "schema": "writing-partner/panel-brief/v1",
+  "panel_id": "panel-example",
+  "artifact_stage": "structural-revision",
+  "decision_frontier": [
+    "Whether stating the thesis earlier improves clarity or removes necessary discovery."
+  ],
+  "project": {
+    "claim": "Example claim",
+    "audience": "expert reader",
+    "purpose": "persuade without overstating",
+    "non_negotiables": ["Preserve the qualification in section two"]
+  },
+  "canonical_artifact": {
+    "path_or_id": "projects/example/canonical.md",
+    "relevant_excerpt": ""
+  },
+  "voice_evidence": {
+    "relevant_event_ids": [],
+    "current_hypotheses": []
+  },
+  "known_conflicts": [],
+  "allowed_sources": [],
+  "budget": {
+    "max_workers": 4,
+    "max_rounds": 1,
+    "model_heterogeneity": "preferred"
+  },
+  "required_controls": {
+    "neutral_baseline": true
+  }
+}
