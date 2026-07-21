@@ -1,30 +1,29 @@
-# Writing Partner
+# Agents
 
-An `awesome-agents` profile for helping a person think, draft, revise, and publish
-real work while respecting their authorship and evolving written voice.
+Portable `awesome-agents` profiles for sustained creative partnerships.
 
-The installed profile is self-contained: it does not require a user-local skill,
-script, or state directory that `awesome-agents` would not install. Its operating
-contract covers real-work-first collaboration, careful preference learning, editorial
-boundaries, evidence, and optional bounded collaboration.
+## Profiles
+
+- **Visual Language Partner** — develops original visual narratives while learning the
+  user's evolving visual language from rated work, edits, and explicit direction.
+- **Writing Partner** — helps a person think, draft, revise, and publish while carefully
+  learning their evolving written voice.
+
+Each installed profile is self-contained and carries its own operational contract,
+references, scripts, and durable-state conventions.
 
 ## Install
 
 From a local checkout:
 
 ```bash
+npx awesome-agents add . --agent visual-language-partner --harness claude-code --global
 npx awesome-agents add . --agent writing-partner --harness claude-code --global
 ```
 
 From GitHub:
 
 ```bash
-npx awesome-agents add pablof7z-agent/agents --agent writing-partner
+npx awesome-agents add pablof7z/agents --agent visual-language-partner
+npx awesome-agents add pablof7z/agents --agent writing-partner
 ```
-
-## Source material
-
-`agents/profiles/writing-partner.agent.yaml` is the installer-discoverable profile.
-`agents/writing-partner/` retains the extended workflow, state, and evaluation design
-material for maintainers and future installer support; the published profile has no
-runtime dependency on it.

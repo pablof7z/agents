@@ -1,0 +1,27 @@
+{
+  "event_type": "rating",
+  "project": "example-project",
+  "round": "territory-scan-1",
+  "candidate": "B",
+  "context": {
+    "artifact": "projects/example-project/rounds/territory-scan-1/B.svg",
+    "held_constant": ["semantic spine", "copy", "format"],
+    "changed_dimensions": ["spatial syntax", "material", "verbal posture"]
+  },
+  "user_response": {
+    "verbatim": "The structure is clear, but it feels too polished. Keep the asymmetry.",
+    "ratings": {
+      "clarity": 5,
+      "ownership": 2,
+      "distinctiveness": 4,
+      "repeatability": 3
+    },
+    "selection": "keep structure",
+    "rejection": "machine-perfect finish"
+  },
+  "interpretation": {
+    "hypothesis": "Test precise structure with visibly human construction cues.",
+    "scope": "project",
+    "confidence": "low"
+  }
+}
