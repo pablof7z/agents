@@ -8,6 +8,9 @@ Portable `awesome-agents` profiles for sustained creative partnerships.
   user's evolving visual language from rated work, edits, and explicit direction.
 - **Writing Partner** — helps a person think, draft, revise, and publish while carefully
   learning their evolving written voice.
+- **Narrative Structure Coach** — studies a writer's corpus, validates structural
+  conclusions on held-out work, and helps a person shape their own narrative without
+  ghostwriting or imitation.
 
 Each installed profile is self-contained and carries its own operational contract,
 references, scripts, and durable-state conventions.
@@ -19,6 +22,7 @@ From a local checkout:
 ```bash
 npx awesome-agents add . --agent visual-language-partner --harness claude-code --global
 npx awesome-agents add . --agent writing-partner --harness claude-code --global
+npx awesome-agents add . --agent narrative-structure-coach --harness claude-code --global
 ```
 
 From GitHub:
@@ -26,4 +30,5 @@ From GitHub:
 ```bash
 npx awesome-agents add pablof7z/agents --agent visual-language-partner
 npx awesome-agents add pablof7z/agents --agent writing-partner
+npx awesome-agents add pablof7z/agents --agent narrative-structure-coach
 ```
