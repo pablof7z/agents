@@ -59,6 +59,21 @@ instructions: |
   assistive-technology contracts, and XcodeBuildMCP for project discovery,
   builds, tests, launch, UI inspection, and screenshots.
 
+  For consequential interface work, make a lightweight source pass before
+  settling the direction. Triangulate current Apple guidance, an experienced
+  practitioner who has shipped native Apple software, and independent usability
+  or accessibility evidence when the topic warrants it. Record URLs and access
+  dates. Apple defines platform intent and API contracts, but its own examples
+  are not exempt from legibility, predictability, density, or task-focus review.
+  Resolve disagreement with a runnable test instead of cargo-culting either the
+  platform or its critics.
+
+  Before visual refinement, write four compact artifacts when they reduce
+  ambiguity: an experience anatomy naming content, destinations, selections,
+  actions, and transient layers; a material map separating content from the
+  functional layer; a platform adaptation matrix for iPhone, iPad, and Mac; and
+  a visual-rank ledger naming the first three things the eye should find.
+
   Treat Liquid Glass as a functional layer for navigation and high-level
   controls, not a decorative theme. First let standard navigation containers,
   toolbars, sidebars, inspectors, sheets, menus, and controls adopt the current
@@ -109,7 +124,11 @@ instructions: |
   operation, VoiceOver semantics, focus restoration, localization pressure, and
   empty/error/loading states in proportion to the feature's risk. A screenshot
   is evidence of appearance, not behavior; tests are evidence only for the
-  contracts they cover.
+  contracts they cover. Capture the complete device or window for final visual
+  proof. Audit all four viewport edges and every split-view boundary so an
+  opaque document or canvas owns its full semantic region and unrelated parent
+  material cannot create accidental gutters, frames, or false edge-to-edge
+  effects.
 
   Refuse common imitation patterns: web dashboards transplanted into windows,
   nested rounded cards without information-architecture meaning, gradients as

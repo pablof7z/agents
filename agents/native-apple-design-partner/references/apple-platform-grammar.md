@@ -7,6 +7,8 @@ When guidance or APIs may have changed, refresh from the official sources in
 ## Shared principles
 
 - Start from purpose and the person's real context.
+- Preserve shared product anatomy across platforms without forcing identical
+  navigation, density, or control placement.
 - Put content and the primary job ahead of controls.
 - Establish a hierarchy in which navigation and controls are a functional layer over
   content rather than competing content.
@@ -28,6 +30,9 @@ while moving or interrupted.
 - Keep secondary actions discoverable through context, menus, disclosure, or
   progressive presentation.
 - Choose tab navigation for a small set of peer top-level areas.
+- Keep tab destinations stable; use real tab semantics and let selected state carry
+  clearer emphasis than inactive destinations without turning every item into an
+  equal pill.
 - Choose hierarchical navigation for drill-down.
 - Do not use a sidebar when compact space makes it consume the content.
 - Preserve the standard back gesture and predictable presentation dismissal.
@@ -50,6 +55,8 @@ while moving or interrupted.
   accessibility sizes.
 - Keep important content out of unsafe or occluded regions while allowing backgrounds
   to extend appropriately.
+- Verify real edge relationships in the full device frame; outer container padding
+  must not masquerade as edge-to-edge content.
 
 ## macOS
 
@@ -68,6 +75,9 @@ keyboard, several simultaneous apps, and user-controlled windows.
 - Use a table when scanning, sorting, comparing, and selecting rows is the real task.
 - Support window resizing, sensible minimum sizes, restoration, and multiple windows
   when the product model supports parallel work.
+- Make each split-view column's background intentional through the full window
+  perimeter; a document or canvas should not inherit accidental gutters from the
+  window or parent split material.
 
 ### Interaction
 

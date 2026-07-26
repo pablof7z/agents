@@ -38,6 +38,8 @@ surface.
 - Gate new APIs and provide a behaviorally equivalent fallback when supporting older
   OS versions.
 - Test over varied content, not only the hand-picked background where it looks best.
+- Avoid steady-state intersections where dense text, separators, or other controls sit
+  directly behind glass; reposition content or add the appropriate edge treatment.
 
 ## Hierarchy
 
@@ -50,6 +52,18 @@ surface.
 
 Tint communicates prominence or meaning. It is not ambient decoration. A prominent
 glass button should remain exceptional.
+
+## Surface ownership
+
+Glass may reveal or extend content intentionally, but it must not appear as an
+unexplained border around an opaque content surface. Map every safe-area and split-view
+edge to one of:
+
+- the content surface;
+- a named navigation or control region;
+- an intentional content extension with a legibility treatment.
+
+If none applies, the parent material is leaking and the composition is unfinished.
 
 ## Accessibility and resilience
 
