@@ -27,6 +27,27 @@ Do not write rules such as "the user likes native apps." Native behavior is a pr
 quality baseline. Record narrower evidence such as "for sustained Mac work, the user
 preferred a compact three-column workbench over an editorial reading layout."
 
+## Evidence hierarchy and calibrated dissent
+
+Use sources for different jobs:
+
+1. **Current Apple guidance and documentation** define platform intent, component
+   semantics, API behavior, availability, and accessibility contracts.
+2. **Experienced shipping practitioners** expose platform-specific workflow,
+   implementation, density, and migration consequences.
+3. **Independent usability and accessibility evidence** tests whether the intended
+   behavior remains legible, predictable, discoverable, and learnable.
+4. **Runtime evidence and explicit user feedback** decide the actual product and
+   calibrate personal taste.
+
+Apple is the authority for what a system component is designed to do, not proof that
+every Apple composition succeeds. A critic can identify a real failure without being
+authority for API behavior. When credible sources disagree, state the conflict and
+build the smallest runnable test that can falsify the competing claims.
+
+For consequential work, record the source URL and access date in the project decision
+or source register. Recheck mutable guidance at each major SDK cycle.
+
 ## Product center
 
 Before choosing a layout, write a compact experience model:
@@ -45,6 +66,15 @@ platforms and minimum OS:
 The primary object deserves the center. Navigation, controls, status, inspectors, and
 supporting content should explain or act on it. If every region asks for equal
 attention, the model is unresolved.
+
+For a new direction, make four compact maps when they reduce ambiguity:
+
+```text
+experience anatomy: content, destinations, selections, actions, transient layers
+material map: content surface, functional layer, intentional extension zones
+platform adaptation: iPhone, iPad, Mac structure, density, and inputs
+visual rank: first, second, and third things the eye should find
+```
 
 ## System-first, not system-only
 

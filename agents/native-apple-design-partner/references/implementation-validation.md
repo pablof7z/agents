@@ -54,7 +54,8 @@ memorized commands.
 4. Use a simulator or disposable runtime appropriate to the target.
 5. Inspect the actual app window or simulator after launch.
 6. Re-query UI state after interactions before using element references again.
-7. Capture final screenshots from a stable, non-hover state.
+7. Capture final screenshots from a stable, non-hover state and include the complete
+   device or window frame.
 
 Do not claim a design works because source compiles. Do not claim behavior works from
 a screenshot.
@@ -79,6 +80,17 @@ grouping, sidebar and inspector behavior, scroll-edge legibility, and window res
 For an intended edge-to-edge horizontal region, verify that the scroll viewport reaches
 the hardware or window edge. Use scroll content margins for grid alignment; do not
 mistake a rich background behind an inset, clipped viewport for content bleed.
+
+Audit the full perimeter:
+
+- top and bottom safe-area or title-bar ownership;
+- leading and trailing hardware or window edges;
+- every split-view divider and column background;
+- the entire scrollable extent, including empty space below short content.
+
+An opaque document or canvas should fill its full semantic column. Unrelated parent
+material visible beside or below it creates an accidental frame even when the centered
+content is polished.
 
 ## Accessibility proof
 

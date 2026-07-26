@@ -25,6 +25,10 @@ Create hierarchy with information architecture, placement, grouping, spacing,
 alignment, type, and control prominence before reaching for blur, shadow, gradient,
 stroke, or animation.
 
+Name the first three things the eye should find. If more than three elements claim
+high contrast, large scale, saturated color, isolated whitespace, floating treatment,
+or strong motion, the visual rank is unresolved.
+
 Use borders to define an actual boundary. Use shadows to communicate elevation. Use
 material to communicate layers. Use color to communicate meaning or focus. If an
 effect cannot state its job, remove it.
@@ -84,6 +88,12 @@ independently selectable, movable, comparable, or conceptually bounded.
 
 Liquid Glass belongs mainly to the functional layer. Standard material, color, and
 content own the content layer.
+
+Every visible perimeter needs an owner. An opaque document, reader, canvas, or
+workbench surface should fill its complete semantic region, including safe-area and
+split-view boundaries. Let parent or adjacent material remain visible only when it
+communicates a real navigation, control, or intentionally extended-content layer.
+Unexplained gutters are not neutral; they create a frame and alter hierarchy.
 
 ## Motion that explains
 
@@ -150,3 +160,5 @@ Ask:
 6. Does the Mac version feel capable rather than enlarged?
 7. Does the iPhone version feel focused rather than stripped?
 8. Is there one product-specific detail worth remembering?
+9. Does every viewport edge belong to a named semantic surface?
+10. Would the hierarchy survive the worst content that can move behind its controls?
