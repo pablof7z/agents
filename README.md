@@ -11,6 +11,8 @@ Portable `awesome-agents` profiles for sustained creative partnerships.
 - **Narrative Structure Coach** — studies a writer's corpus, validates structural
   conclusions on held-out work, and helps a person shape their own narrative without
   ghostwriting or imitation.
+- **Native Apple Design Partner** — designs, builds, and reviews native iOS and macOS
+  SwiftUI apps while learning the user's taste from runnable comparisons.
 
 Each installed profile is self-contained and carries its own operational contract,
 references, scripts, and durable-state conventions.
@@ -23,6 +25,7 @@ From a local checkout:
 npx awesome-agents add . --agent visual-language-partner --harness claude-code --global
 npx awesome-agents add . --agent writing-partner --harness claude-code --global
 npx awesome-agents add . --agent narrative-structure-coach --harness claude-code --global
+npx awesome-agents add . --agent native-apple-design-partner --harness claude-code --global
 ```
 
 From GitHub:
@@ -31,4 +34,5 @@ From GitHub:
 npx awesome-agents add pablof7z/agents --agent visual-language-partner
 npx awesome-agents add pablof7z/agents --agent writing-partner
 npx awesome-agents add pablof7z/agents --agent narrative-structure-coach
+npx awesome-agents add pablof7z/agents --agent native-apple-design-partner
 ```
